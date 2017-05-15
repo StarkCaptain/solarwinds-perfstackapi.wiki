@@ -1,12 +1,12 @@
-Welcome to the solarwinds-perfstackapi wiki!
-- [Exported Functions](#title-1)
-  - [Enable-TrustAllCertificates](#title-2)
-  - [New-SWBasicAuthCreds](#title-3)
-  - [New-SWSession](#title-4)
-  - [Get-SWEntities](#title-5)
-  - [Get-SWEntityMetrics](#title-6)
-  - [Get-SWMeasurement](#title-7)
-  - [Get-SWEntityRelationships](#title-8)
+Exported Functions
+
+  - [Enable-TrustAllCertificates](#Enable-TrustAllCertificates)
+  - [New-SWBasicAuthCreds](#New-SWBasicAuthCreds)
+  - [New-SWSession](#New-SWSession)
+  - [Get-SWEntities](#Get-SWEntities)
+  - [Get-SWEntityMetrics](#Get-SWEntityMetrics)
+  - [Get-SWMeasurement](#Get-SWMeasurement)
+  - [Get-SWEntityRelationships](#Get-SWEntityRelationships)
 
 # Exported Functions
 
@@ -86,6 +86,69 @@ The Status parameter can be used to sort results based on the status of an objec
 The Type ot instanceType parameter can be used to sort results based on the type of an object. For example you can specifcy a type of nodes to only return node entities.
 ### PARAMETER ShowAttributes
 Shows an example of the attributes you can filter on. This parameter cannot be used with any other filter parameters. 
-***
 
 ***
+
+## Get-SWEntityMetrics
+
+### SYNOPSIS
+Gets a list of Entity Metrics 
+### DESCRIPTION
+Gets a list of Entity Metrics from the entities/metrics API endpoint. You can also retrieve current measurements for each metric
+### PARAMETER ServerName
+The solarwinds FQDN servername. 
+### PARAMETER WebSession
+An existing Microsoft.PowerShell.Commands.WebRequestSession. Use the New-SWSession to generate a web session
+### PARAMETER ServerPort
+Only required if your solarwinds website is not running on the default port of 443
+### PARAMETER EntityId
+The unique entityID of the entity you want to get metrics from. 
+### PARAMETER Count
+When Count is specified this will return the available measurements from each metric of the entity. A count of 1 will return the most recent measurement.
+
+***
+
+## Get-SWMeasurement
+
+
+
+
+### SYNOPSIS
+Gets measurements from a specific metric entity id
+### DESCRIPTION
+Gets measurements from a specific metric entity id from the metrics/ API endpoint.
+### PARAMETER ServerName
+The solarwinds FQDN servername. 
+### PARAMETER WebSession
+An existing Microsoft.PowerShell.Commands.WebRequestSession. Use the New-SWSession to generate a web session
+### PARAMETER ServerPort
+Only required if your solarwinds website is not running on the default port of 443
+### PARAMETER EntityId
+The unique entityID of the entity you want to get metrics from. 
+### PARAMETER MetricId
+The unique entityID of the entity you want to get metrics from. 
+### PARAMETER Count
+When Count is specified this will return the available measurements from each metric of the entity. A count of 1 will return the most recent measurement.
+### PARAMETER Resolution
+Since there is no official documentation from SolarWinds, I beleive this parameter only applies to the perfstack UI when returning measurements.
+### PARAMETER StartDate
+Sepecify the start date and time range to retrieve measurements from. EndDate is required with this parameter. A valid date time is required.
+### PARAMETER EndDate
+Sepecify the end date and time range to retrieve measurements from. StartDate is required with this parameter. A valid date time is required.
+
+***
+
+## Get-SWEntityRelationships
+
+### SYNOPSIS
+Gets a list of Entity relationships 
+### DESCRIPTION
+Gets a list of relationships from an entity such as applications, groups, hosts, datacenters, volumes, etc.
+### PARAMETER ServerName
+The solarwinds FQDN servername. 
+### PARAMETER WebSession
+An existing Microsoft.PowerShell.Commands.WebRequestSession. Use the New-SWSession to generate a web session
+### PARAMETER ServerPort
+Only required if your solarwinds website is not running on the default port of 443
+### PARAMETER EntityId
+The unique entityID of the entity you want to get metrics from. 
