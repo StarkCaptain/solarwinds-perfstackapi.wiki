@@ -1,12 +1,12 @@
 Exported Functions
 
-  - [Enable-TrustAllCertificates](#enable-TrustAllCertificates)
-  - [New-SWBasicAuthCreds](#new-SWBasicAuthCreds)
-  - [New-SWSession](#new-SWSession)
-  - [Get-SWEntities](#get-SWEntities)
-  - [Get-SWEntityMetrics](#get-SWEntityMetrics)
-  - [Get-SWMeasurement](#get-SWMeasurement)
-  - [Get-SWEntityRelationships](#get-SWEntityRelationships)
+  - [Enable-TrustAllCertificates](#enable-trustallcertificates)
+  - [New-SWBasicAuthCreds](#new-swbasicauthcreds)
+  - [New-SWSession](#new-swsession)
+  - [Get-SWEntities](#get-swentities)
+  - [Get-SWEntityMetrics](#get-swentitymetrics)
+  - [Get-SWMeasurement](#get-swmeasurement)
+  - [Get-SWEntityRelationships](#get-swentityrelationships)
 
 # Exported Functions
 
