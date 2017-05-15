@@ -12,7 +12,7 @@
 
    `$WebSession = New-SWSession -ServerName 'solarwinds.test.com' -Credential $Cred -ServerPort '6751'`
 
-4. Read the Module Help `Get-Help solarwinds-perfstackapi`
+4. Read the Module Help `Get-Help function-name`
 
 ## Basic Examples
 
